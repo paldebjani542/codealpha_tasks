@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Details | AuraCart by Debjani Pal</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="/" class="brand">AuraCart <span>by Debjani Pal</span></a>
+      <div class="nav-links">
+        <a href="/">Shop</a>
+        <div id="auth-slot" style="display:flex;gap:16px;align-items:center;"></div>
+        <a href="/cart.html" class="cart-pill">Cart <span class="cart-badge" id="cart-count">0</span></a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div style="margin-top:20px;">
+      <a href="/" style="color:#4f46e5;font-weight:600;">&larr; Back to All Products</a>
+    </div>
+    <div id="product-detail"></div>
+    <h2 style="margin:32px 0 18px;">Related Products</h2>
+    <div class="grid" id="related-grid"></div>
+  </main>
+
+  <footer>
+    Built by <strong>Debjani Pal</strong> (<a href="https://github.com/Paldebjani542" target="_blank" rel="noopener" style="color:#4f46e5;font-weight:600;">@Paldebjani542</a>) &bull; CodeAlpha Full Stack Development Internship (Task 1)
+  </footer>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/product.js"></script>
+</body>
+</html>
