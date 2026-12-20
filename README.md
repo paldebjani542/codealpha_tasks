@@ -1,3 +1,1 @@
-# codealpha_tasks
-codealpha_tasks
 CodeAlpha_EcommerceStore
